@@ -102,7 +102,7 @@ class _AdminScreenState extends State<AdminScreen> {
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return Scaffold(
-      backgroundColor: isDark ? AppColors.black : const Color(0xFFF0F5F3),
+      backgroundColor: isDark ? AppColors.black : const Color(0xFFF0F5FF),
       appBar: AppBar(
         backgroundColor: isDark ? const Color(0xFF111111) : AppColors.tealDark,
         foregroundColor: Colors.white,

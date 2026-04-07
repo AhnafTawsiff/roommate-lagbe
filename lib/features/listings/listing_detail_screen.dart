@@ -154,7 +154,7 @@ class _ListingDetailScreenState extends State<ListingDetailScreen> {
     final phoneNumber  = widget.listing['phone_number'] as String? ?? '';
 
     return Scaffold(
-      backgroundColor: isDark ? AppColors.black : const Color(0xFFF0F5F3),
+      backgroundColor: isDark ? AppColors.black : const Color(0xFFF0F5FF),
       body: CustomScrollView(
         slivers: [
           SliverAppBar(

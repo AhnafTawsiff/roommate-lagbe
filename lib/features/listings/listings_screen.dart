@@ -248,7 +248,7 @@ class _HeaderState extends State<_Header> {
       decoration: BoxDecoration(
         gradient: isDark ? null : const LinearGradient(
           begin: Alignment.topLeft, end: Alignment.bottomRight,
-          colors: [Color(0xFF0B7B5E), Color(0xFF1FBF93)],
+          colors: [Color(0xFF3B8FE8), Color(0xFF68B5FC)],
         ),
         color: isDark ? const Color(0xFF111111) : null,
       ),
@@ -260,7 +260,7 @@ class _HeaderState extends State<_Header> {
             Padding(
               padding: const EdgeInsets.fromLTRB(16, 12, 8, 0),
               child: Row(children: [
-                const AppLogo(onDark: true, height: 28),
+                const AppLogo(onDark: true, height: 36),
                 const Spacer(),
                 // Token balance chip
                 MouseRegion(
@@ -401,7 +401,7 @@ class _TabChip extends StatelessWidget {
         margin: const EdgeInsets.only(right: 4),
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
         decoration: BoxDecoration(
-          color: active ? (isDark ? const Color(0xFF0A0A0A) : const Color(0xFFF0F5F3))
+          color: active ? (isDark ? const Color(0xFF0A0A0A) : const Color(0xFFF0F5FF))
               : Colors.transparent,
           borderRadius: const BorderRadius.vertical(top: Radius.circular(10)),
         ),

@@ -154,7 +154,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
     final isWide    = MediaQuery.of(context).size.width > 600;
 
     return Scaffold(
-      backgroundColor: isDark ? AppColors.black : const Color(0xFFF0F5F3),
+      backgroundColor: isDark ? AppColors.black : const Color(0xFFF0F5FF),
       body: Column(
         children: [
           _buildHeader(isDark, themeMode),
@@ -326,7 +326,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
             ? null
             : const LinearGradient(
                 begin: Alignment.topLeft, end: Alignment.bottomRight,
-                colors: [Color(0xFF0B7B5E), Color(0xFF1FBF93)],
+                colors: [Color(0xFF3B8FE8), Color(0xFF68B5FC)],
               ),
         color: isDark ? const Color(0xFF111111) : null,
       ),
@@ -335,7 +335,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
           child: Row(children: [
-            const AppLogo(onDark: true, height: 28),
+            const AppLogo(onDark: true, height: 36),
             const Spacer(),
             MouseRegion(
               cursor: SystemMouseCursors.click,

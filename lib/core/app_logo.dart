@@ -23,7 +23,7 @@ class AppLogo extends StatelessWidget {
       errorBuilder: (_, __, ___) => Text(
         'RoommateLagbe',
         style: TextStyle(
-          color: onDark ? Colors.white : const Color(0xFF0B7B5E),
+          color: onDark ? Colors.white : const Color(0xFF3B8FE8),
           fontSize: 18,
           fontWeight: FontWeight.w700,
         ),

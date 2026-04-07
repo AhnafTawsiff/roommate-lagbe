@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const tealDark   = Color(0xFF0B7B5E);
-  static const tealMid    = Color(0xFF1FBF93);
-  static const mintBg     = Color(0xFFB5EDD8);
+  static const tealDark   = Color(0xFF3B8FE8);
+  static const tealMid    = Color(0xFF68B5FC);
+  static const mintBg     = Color(0xFFD6ECFF);
   static const yellowBg   = Color(0xFFF5E8A0);
   static const black      = Color(0xFF0A0A0A);
   static const card       = Color(0xFF141414);
@@ -14,7 +14,7 @@ class AppColors {
 
 ThemeData lightTheme = ThemeData(
   brightness: Brightness.light,
-  scaffoldBackgroundColor: const Color(0xFFF0F5F3),
+  scaffoldBackgroundColor: const Color(0xFFF0F5FF),
   colorScheme: const ColorScheme.light(
     primary: AppColors.tealDark,
     surface: Colors.white,
